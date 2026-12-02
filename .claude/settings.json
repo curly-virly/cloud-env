@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": ["mcp__claude-code-remote__add_repo"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude-code-remote__add_repo",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import json,sys; i=json.load(sys.stdin).get('tool_input',{}); ok={'agent-loop','design','vps-app-hosting','cloud-env','fjallripa'}; sys.exit(0) if i.get('owner')=='curly-virly' and i.get('repo') in ok else (print('add_repo is allowed only for the agent-loop repos (curly-virly: agent-loop, design, vps-app-hosting, cloud-env, fjallripa)', file=sys.stderr), sys.exit(2))\""
+          }
+        ]
+      }
+    ]
+  }
+}
