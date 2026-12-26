@@ -4,8 +4,8 @@ Shared, tested setup recipes for cloud environments. `README.md` has the rules f
 
 ## Agent loop
 
-This repo is in the agent loop (`curly-virly/agent-loop`: `SPEC.md`, prompts, `repos.md`; kind docs/config, `approve` mode,
-since 2026-12-02). Issues with `ready` are built, checked and merged by agents; the rules there apply here, and this section
+This repo is in the agent loop (`curly-virly/agent-loop`: `SPEC.md`, prompts, `repos.md`; kind and mode in `repos.md`,
+since 2026-12-02). Agents build, check and merge what that mode allows (`SPEC.md`, What may start); the rules there apply here, and this section
 adds what is specific to this repo. New issues for the loop use the **Intent** template.
 
 - **Requests**: when Jens asks for something to be built, follow agent-loop `prompts/planner.md`: intent issues, then
